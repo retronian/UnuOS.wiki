@@ -47,3 +47,7 @@ Images for individual ROMs inside a collection use the normal box art location.
 - Missing or incorrect paths will not launch correctly.
 - The order in the `.txt` file is the display order.
 - To hide a collection, prefix the collection filename with `.`.
+
+## Related
+
+Game Focus Mode uses the same collection file format. See [Game Focus Mode](Game-Focus-Mode).
