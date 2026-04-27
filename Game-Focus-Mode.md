@@ -1,5 +1,3 @@
-# Game Focus Mode
-
 Game Focus Mode shows only a selected set of games in the launcher. It is useful when you want a smaller, curated list instead of browsing every ROM on the SD card.
 
 ## Creating The Selection File
