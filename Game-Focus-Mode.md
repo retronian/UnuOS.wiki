@@ -1,3 +1,5 @@
+# Game Focus Mode
+
 Game Focus Mode shows only a selected set of games in the launcher. It is useful when you want a smaller, curated list instead of browsing every ROM on the SD card.
 
 ## Creating The Selection File
@@ -12,8 +14,9 @@ Add one ROM path per line. Paths should start from the SD card root.
 
 ```text
 /Roms/Game Boy (GB)/Tetris.gb
-/Roms/Game Boy Advance (GBA)/Metroid Fusion.gba
-/Roms/Super Nintendo Entertainment System (SFC)/Super Metroid.sfc
+/Roms/Game Boy (GB)/Final Fantasy Adventure.gb
+/Roms/Nintendo Entertainment System (FC)/Final Fantasy II.nes
+/Roms/PC Engine (PCE)/Bonk's Adventure.pce
 ```
 
 When `Selection.txt` exists, UnuOS shows only the games listed in that file.
