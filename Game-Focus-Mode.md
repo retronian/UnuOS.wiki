@@ -20,6 +20,12 @@ Add one ROM path per line. Paths should start from the SD card root.
 
 When `Selection.txt` exists, UnuOS shows only the games listed in that file.
 
+## Screenshots
+
+| English | Japanese | Simplified Chinese |
+| --- | --- | --- |
+| ![Game Focus Mode in English](images/game-focus-en.png) | ![Game Focus Mode in Japanese](images/game-focus-ja.png) | ![Game Focus Mode in Simplified Chinese](images/game-focus-zh-cn.png) |
+
 ## Behavior
 
 - The listed games are shown in the same order as `Selection.txt`.
