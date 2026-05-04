@@ -1,23 +1,6 @@
-Game Focus Mode shows only a selected set of games in the launcher. It is useful when you want a smaller, curated list instead of browsing every ROM on the SD card.
+Game Focus Mode shows only your favorite games.
 
-## Creating The Selection File
-
-Create this file on the SD card:
-
-```text
-/Collections/Selection.txt
-```
-
-Add one ROM path per line. Paths should start from the SD card root.
-
-```text
-/Roms/Game Boy (GB)/Tetris.gb
-/Roms/Game Boy (GB)/Final Fantasy Adventure.gb
-/Roms/Nintendo Entertainment System (FC)/Final Fantasy II.nes
-/Roms/PC Engine (PCE)/Bonk's Adventure.pce
-```
-
-When `Selection.txt` exists, UnuOS shows only the games listed in that file.
+Use it when you want the launcher to temporarily hide the full SD card library and focus on a smaller set of games.
 
 ## Screenshots
 
@@ -25,23 +8,28 @@ When `Selection.txt` exists, UnuOS shows only the games listed in that file.
 | --- | --- | --- |
 | ![Game Focus Mode in English](images/game-focus-en.png) | ![Game Focus Mode in Japanese](images/game-focus-ja.png) | ![Game Focus Mode in Simplified Chinese](images/game-focus-zh-cn.png) |
 
-## Behavior
+## Favorites
 
-- The listed games are shown in the same order as `Selection.txt`.
-- Settings, Tools, Collections, Recently Played, and system folders are hidden while Game Focus Mode is active.
-- Empty lines are ignored.
-- Missing or incorrect paths are skipped.
-- Removing or renaming `Selection.txt` returns the launcher to the normal full library view.
+While browsing games in the launcher:
 
-## Box Art
+| Shortcut | Action |
+| --- | --- |
+| `Y` | Add or remove the selected game from Favorites |
+| `SELECT` + `Y` | Toggle Game Focus Mode |
 
-Selected games use their normal box art locations.
+Favorite games show a `★` mark before their name and appear in the `Favorites` root list.
 
-```text
-/Roms/Game Boy Advance (GBA)/Metroid Fusion.gba
-/Roms/Game Boy Advance (GBA)/.res/Metroid Fusion.gba.png
-```
+## What Changes
+
+When Game Focus Mode is enabled, the launcher shows only favorite games.
+
+Press `SELECT` + `Y` again to return to the normal launcher.
+
+Game Focus Mode stays enabled or disabled after reboot until you toggle it again.
 
 ## Notes
 
-`Selection.txt` uses the same format as regular collection files.
+- Favorites are saved in `.userdata/shared/.unuos/favorites.txt`.
+- Game Focus Mode state is saved in `.userdata/shared/.unuos/favorite_focus.txt`.
+- Missing games are skipped.
+- Favorite order follows the order games were added.

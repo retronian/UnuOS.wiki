@@ -13,3 +13,4 @@ Feature documentation and SD card setup notes for UnuOS.
 - [Localization](Localization)
 - [Game Focus Mode](Game-Focus-Mode)
 - [Shortcuts](Shortcuts)
+- [Supported Devices](Supported-Devices)
